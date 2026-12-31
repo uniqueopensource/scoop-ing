@@ -18,3 +18,10 @@ Scoop installs the declared `main/python` dependency and checks the portable arc
 Qualified on Windows x64 in a disposable standard-user account using the official Scoop installer, unchanged RemoteSigned policy, Python 3.15.3, exact portable payload, local Unicode-path CLI checks and uninstall. [Qualification run](https://github.com/uniqueopensource/ING/actions/runs/51353830550) tested this manifest in a local bucket; public-URL qualification is tracked separately.
 
 This is a first-party independent bucket, not an entry in the Scoop Main or Extras repositories. Source: [uniqueopensource/ING](https://github.com/uniqueopensource/ING). License: Apache-2.0.
+
+<!-- CONTRIBUTORS:START -->
+<h2>Contributors <a href="https://github.com/uniqueopensource/scoop-ing/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/scoop-ing/main/.github/contributors/count.svg" alt="1" height="20" align="top"/></a></h2>
+<p>
+  <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/scoop-ing/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+</p>
+<!-- CONTRIBUTORS:END -->
