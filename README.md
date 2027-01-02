@@ -1,4 +1,15 @@
-# ING Scoop bucket
+<div align="center">
+
+<h1>ING for Scoop</h1>
+
+**Install ING on Windows with Scoop.**
+
+[Website](https://uniqueoss.com) · [Issues](https://github.com/uniqueopensource/scoop-ing/issues)
+
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/scoop-ing?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/scoop-ing/stargazers)
+[![License](https://img.shields.io/badge/license-Apache%202.0-2EA44F)](LICENSE)
+
+</div>
 
 The official UniqueOSS Scoop bucket for ING 0.1.2 (beta), a local requirement graph and change-impact planning tool.
 
