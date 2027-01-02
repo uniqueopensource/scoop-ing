@@ -31,8 +31,9 @@ Qualified on Windows x64 in a disposable standard-user account using the officia
 This is a first-party independent bucket, not an entry in the Scoop Main or Extras repositories. Source: [uniqueopensource/ING](https://github.com/uniqueopensource/ING). License: Apache-2.0.
 
 <!-- CONTRIBUTORS:START -->
-<h2>Contributors <a href="https://github.com/uniqueopensource/scoop-ing/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/scoop-ing/main/.github/contributors/count.svg" alt="1" height="20" align="top"/></a></h2>
+<h2>Contributors <a href="https://github.com/uniqueopensource/scoop-ing/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/scoop-ing/main/.github/contributors/count.svg" alt="2" height="20" align="top"/></a></h2>
 <p>
   <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/scoop-ing/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+  <a href="https://github.com/claude" title="claude"><img src="https://raw.githubusercontent.com/uniqueopensource/scoop-ing/main/.github/contributors/claude.svg" width="40" height="40" alt="claude"/></a>
 </p>
 <!-- CONTRIBUTORS:END -->
